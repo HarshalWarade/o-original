@@ -1,15 +1,15 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-import App from "./App";
 import ThemeProvider from "./providers/ThemeProvider";
 
 import "./index.css";
+import { AppRouter } from "./routes/AppRoutes";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>
     <ThemeProvider>
-      <App />
+      <AppRouter />
     </ThemeProvider>
   </React.StrictMode>,
 );
